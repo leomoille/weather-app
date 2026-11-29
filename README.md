@@ -2,6 +2,10 @@
 
 Application web légère en HTML, CSS et JavaScript vanilla permettant de consulter la météo actuelle et les prévisions sur 5 jours pour n'importe quelle ville, en utilisant les API gratuites d'[Open-Meteo](https://open-meteo.com/) (sans clé API requise).
 
+## Aperçu
+
+![Aperçu de Weather App](./assets/screenshot.png)
+
 ## Fonctionnalités
 
 - **Recherche par ville** : conversion du nom de la ville en coordonnées géographiques via l'API de géocodage Open-Meteo.
@@ -13,9 +17,11 @@ Application web légère en HTML, CSS et JavaScript vanilla permettant de consul
 
 ```text
 weather-app/
-├── index.html   # Structure HTML, styles CSS intégrés et chargement du module principal
-├── app.js       # Gestion du formulaire, mapping des codes météo WMO et affichage dans le DOM
-└── api.js       # Appels aux API Open-Meteo (géocodage et prévisions météo)
+├── index.html            # Structure HTML, styles CSS intégrés et chargement du module principal
+├── app.js                # Gestion du formulaire, mapping des codes météo WMO et affichage dans le DOM
+├── api.js                # Appels aux API Open-Meteo (géocodage et prévisions météo)
+└── assets/
+    └── screenshot.png    # Capture d'écran de l'application
 ```
 
 ## Utilisation
