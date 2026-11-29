@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root { font-family: system-ui, sans-serif; color: #1e293b; background: #f8fafc; }
+        body { max-width: 680px; margin: 2rem auto; padding: 0 1rem; }
+        form { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; }
+        input { flex: 1; padding: 0.6rem 0.8rem; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 1rem; }
+        button { padding: 0.6rem 1.2rem; background: #2563eb; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-size: 1rem; }
+        button:disabled { opacity: 0.6; cursor: wait; }
+        .status { color: #dc2626; font-weight: 500; min-height: 1.5rem; }
+        .current-box { background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 1px 3px rgb(0 0 0 / 0.1); margin-bottom: 1.5rem; }
+        .temp-big { font-size: 2.5rem; font-weight: 700; margin: 0.5rem 0; }
+        .forecast-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 0.75rem; }
+        .forecast-card { background: #fff; padding: 1rem; border-radius: 8px; text-align: center; box-shadow: 0 1px 3px rgb(0 0 0 / 0.1); }
+        [hidden] { display: none !important; }
+  </style>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+    <main>
+        <h1>Weather App</h1>
+
+        <form id="search-form">
+            <input type="text" id="city-input" placeholder="Entrez le nom de la ville" required>
+            <button type="submit" id="submit-btn">Rechercher</button>
+        </form>
+
+        <p id="status-msg" class="status" aria-live="polite"></p>
+
+        <section id="weather-result" hidden>
+            <div class="current-box">
+                <h2 id="location-name"></h2>
+                <p id="current-temp" class="temp-big"></p>
+                <p id="current-desc"></p>
+                <p id="current-meta"></p>
+            </div>
+
+            <h2>Prévisions sur 5 jours</h2>
+            <div id="forecast-list" class="forecast-grid"></div>
+        </section>
+    </main>
+</body>
+</html>
